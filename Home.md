@@ -22,7 +22,7 @@
 
 # モデル
 ```
-user(id, name, email, pass, profile, image_url)
+user(id, name, login_id, pass, profile, image_url)
 post(id, user_id, message, content, created_at)
 like(id, user_id, post_id, created_at)
 follow(id, followee_id, follower_id)
